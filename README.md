@@ -1,219 +1,434 @@
-# Ex.No.10 - Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
+# EXP.NO. 10: CONTENT CREATION (REPORTS, ARTICLES, CASE STUDIES, ETC.) USING PROMPT PATTERNS
 
-## Aim:
-To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
+### **DATE:** 11/12/2026
 
-## Algorithm
+### **REGISTER NUMBER:** 212225220099
 
-1. Start by identifying business communication patterns (report, case study, proposal, or strategy brief).
-2. Study prompt patterns such as query decomposition, decision making, semantic filtering, answer engineering, and tail generation.
-3. Choose a business topic or scenario (e.g., marketing growth, AI in customer analytics).
-4. Create basic prompts to generate initial drafts.
-5. Refine the prompt by applying advanced techniques to control tone, structure, and data consistency.
-6. Compare results between simple and refined prompts.
-7. Evaluate and finalize the business document for accuracy and presentation quality.
+## AIM
 
-## AI Tools Required
+To demonstrate how different prompting techniques can be used to generate structured and meaningful content such as reports, articles, case studies, and creative works using ChatGPT. The experiment focuses on improving content quality, accuracy, creativity, and organization through different prompt patterns.
 
-ChatGPT or any other Large Language Model (LLM) such as Google Gemini or Microsoft Copilot.
+## OBJECTIVES
 
-# Business Prompt Engineering Workflow
+1. To understand different prompt patterns used for content generation.
+2. To generate reports and articles using AI tools.
+3. To apply different prompting techniques to improve content quality.
+4. To compare basic and advanced prompt outputs.
+5. To evaluate the accuracy, creativity, and coherence of generated content.
+6. To produce a final polished version using prompt refinement.
 
-## 1. Procedure
+## TOOLS REQUIRED
 
-### 1.1 Understanding Prompt Patterns
+1. ChatGPT – For content generation and prompt refinement.
+2. Google Gemini – For alternative content generation.
+3. Claude AI – For generating structured content.
+4. Internet Browser – For research and fact verification.
 
-#### Query Decomposition
-Break down business topics into measurable and analyzable components.
+## TEST CASE SCENARIOS SELECTED
 
-#### Decision Making
-Guide AI to select between strategies or directions.
+**Scenario 1:** Educational Report on Renewable Energy.
 
-#### Answer Engineering
-Specify structure such as Executive Summary, Strategy, Analysis, and Results.
+**Scenario 2:** Article on Climate Change.
 
-#### Semantic Filter
-Maintain business tone and professionalism.
+## PROCEDURE
 
-#### Tail Generation
-Extend the report with recommendations and future improvements.
+### Step 1: Introduction to Prompt Patterns
 
-#### Fact-Check List
-Verify accuracy, business claims, and numerical details.
+Prompt patterns are structured methods of writing instructions to guide an AI model to produce better responses.
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/d98dd5ca-f42e-4166-a4f4-abeea0170675" />
+The following seven prompt patterns are used in this experiment.
 
-## 2. Flow Diagram – Business Prompt Workflow
+### 1. Query Decomposition Pattern
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/634730bf-9b19-408b-87a7-6aabd49beaf7" />
+**Definition:**
 
-## 3. Test Case Scenarios
+Query decomposition is a prompting technique that divides a complex question into smaller and simpler questions to generate a detailed and organized response.
 
-### 3.1 Test Case 1 – Business Report: AI Integration in Marketing
+**Prompt:**
 
-#### 3.1.1 First Draft (Basic Prompt)
+"Prepare an educational report on renewable energy. Divide the topic into introduction, types of renewable energy, working principles, advantages, disadvantages, applications, challenges, and future scope."
 
-##### Prompt
+**Expected Output:**
 
-Write a business report on how companies use AI in marketing.
+A structured report containing separate sections explaining different aspects of renewable energy.
 
-##### Output
+**Applications:**
+- Preparing academic reports.
+- Research documentation.
+- Analyzing complex topics.
 
-Businesses are increasingly using AI for marketing automation, customer engagement, and predictive analytics. Chatbots and recommendation engines enhance user experience and boost sales.
+**Benefits:**
+- Simplifies complex topics.
+- Improves content organization.
+- Provides detailed information.
 
-#### 3.1.2 Refined Prompt (Using Query Decomposition + Decision Making)
+### 2. Decision-Making Pattern
 
-##### Prompt
+**Definition:**
 
-Create a structured business report on AI integration in marketing. Include sections: Introduction, Key AI Technologies, Business Impact, Challenges, and Future Outlook. Use a formal tone.
+Decision-making prompting asks the AI model to evaluate multiple options and select the most suitable one based on given requirements.
 
-##### Output
+**Prompt:**
 
-### Business Report – AI Integration in Marketing
+"Consider solar energy, wind energy, hydropower, and biomass energy. Compare these renewable energy sources based on cost, availability, environmental impact, and practical applications. Select the most suitable renewable energy source for rural areas and explain your decision."
 
-#### 1. Introduction
+**Expected Output:**
 
-Artificial Intelligence is transforming marketing strategies through automation and data analytics.
+A comparison of different renewable energy sources with a justified selection based on the specified criteria.
 
-#### 2. Key Technologies
+**Applications:**
+- Selecting suitable project topics.
+- Comparing alternatives.
+- Supporting decision-making.
 
-AI-driven chatbots, predictive modeling, and sentiment analysis tools are enabling precision targeting.
+**Benefits:**
+- Helps evaluate different options.
+- Provides logical comparisons.
+- Supports informed decisions.
 
-#### 3. Business Impact
+### 3. Answer Engineering Pattern
 
-Enhanced ROI, improved customer retention, and optimized ad spend.
+**Definition:**
 
-#### 4. Challenges
+Answer engineering is a prompting technique that specifies how the AI-generated response should be structured, formatted, and presented.
 
-Data privacy concerns and model bias remain major obstacles.
+**Prompt:**
 
-#### 5. Future Outlook
+"Write an educational report on renewable energy using the following format: Title, Abstract, Introduction, Types of Renewable Energy, Advantages, Disadvantages, Applications, Challenges, Future Scope, and Conclusion. Use simple academic English, clear headings, and bullet points."
 
-By 2030, AI-powered personalization will dominate marketing campaigns globally.
+**Expected Output:**
 
-#### 3.1.3 Final Version (Using Semantic Filtering + Tail Generation)
+A properly formatted educational report with headings, explanations, and organized information.
 
-## Comprehensive Business Report: AI in Modern Marketing – 2025
+**Applications:**
+- Academic report preparation.
+- Assignment writing.
+- Technical documentation.
 
-Artificial Intelligence (AI) has emerged as a core enabler of digital marketing transformation. By analyzing customer data in real-time, AI allows hyper-personalized campaigns and data-driven decision-making.
+**Benefits:**
+- Produces well-structured content.
+- Improves readability.
+- Maintains a consistent format.
 
-### 1. Strategic Adoption
+### 4. Fact Checklist Pattern
 
-Companies like Amazon and Netflix leverage predictive analytics for customer segmentation and product recommendations.
+**Definition:**
 
-### 2. Benefits
+The fact checklist pattern instructs the AI model to verify important facts, identify unsupported statements, and avoid presenting incorrect information as true.
 
-- Improved ROI through automation
-- Better audience targeting
-- Enhanced conversion rates
+**Prompt:**
 
-### 3. Ethical Considerations
+"Prepare a report on renewable energy. Include factual information about solar, wind, hydro, and biomass energy. Check scientific explanations, distinguish established facts from estimates, avoid unsupported statistics, and provide reliable references for numerical claims."
 
-- Transparency
-- Bias management
-- Responsible AI adoption
+**Expected Output:**
 
-## Conclusion
+A report containing factual explanations of renewable energy sources, with important claims identified for verification.
 
-AI is no longer an option—it is a strategic imperative for business success in a data-driven economy.
+**Applications:**
+- Research reports.
+- Educational articles.
+- Technical documentation.
 
-### Diagram – Report Development Cycle
+**Benefits:**
+- Reduces factual errors.
+- Encourages reliable information.
+- Improves content credibility.
 
-<img width="250" height="200" alt="image" src="https://github.com/user-attachments/assets/c98c8e4e-fb79-4e2a-8a90-208531b25fac" />
+### 5. Tail Generation Pattern
 
-### 3.2 Test Case 2 – Case Study: Predictive Analytics in Retail
+**Definition:**
 
-#### 3.2.1 Basic Prompt
+Tail generation is a prompting technique that asks the AI model to continue existing content logically by extending explanations, ideas, or narratives.
 
-##### Prompt
+**Prompt:**
 
-Write a case study on how predictive analytics helps retail businesses.
+"Continue the renewable energy report by extending the discussion on future developments. Explain improvements in solar technology, wind energy systems, battery storage, smart grids, and the role of renewable energy in sustainable development."
 
-##### Output
+**Expected Output:**
 
-Retailers use predictive analytics to forecast demand, optimize inventory, and increase sales.
+Additional paragraphs discussing technological developments and the future of renewable energy.
 
-#### 3.2.2 Refined Prompt (Using Answer Engineering + Semantic Filter)
+**Applications:**
+- Extending reports.
+- Developing long-form articles.
+- Continuing stories and explanations.
 
-##### Prompt
+**Benefits:**
+- Adds more depth to content.
+- Maintains continuity.
+- Develops ideas further.
 
-Write a formal business case study on predictive analytics in retail. Include sections: Problem, Solution, Implementation, and Results.
+### 6. Menu Actions Pattern
 
-##### Output
+**Definition:**
 
-## Case Study – Predictive Analytics in Retail
+Menu actions provide the AI model with multiple content-generation choices and instruct it to select or perform a suitable action based on the user's requirement.
 
-### Problem
+**Prompt:**
 
-Overstocking and supply chain inefficiencies caused revenue loss.
+"Create content about renewable energy. Choose the most appropriate action from the following options:
 
-### Solution
+1. Prepare a short educational article.
+2. Create a detailed academic report.
+3. Develop a case study.
+4. Prepare a presentation summary.
 
-Predictive analytics models analyzed seasonal trends.
+Select option 2 and generate a detailed academic report with suitable headings and explanations."
 
-### Implementation
+**Expected Output:**
 
-The company used Python-based machine learning tools to forecast demand.
+A detailed academic report selected from the available content-generation options.
 
-### Results
+**Applications:**
+- Generating different content formats.
+- Creating reports and articles.
+- Preparing educational materials.
 
-- Inventory costs reduced by 22%
-- Order accuracy improved by 30%
+**Benefits:**
+- Provides multiple content choices.
+- Makes prompt interaction flexible.
+- Helps generate task-specific outputs.
 
-### Outcome
+### 7. Semantic Filter Pattern
 
-The use of AI-driven analytics improved decision-making and operational efficiency across stores.
+**Definition:**
 
-### 3.3 Test Case 3 – Creative Business Writing: AI Startup Pitch
+Semantic filtering is a prompting technique that controls the meaning, tone, writing style, and type of information included in the generated content.
 
-#### Prompt
+**Prompt:**
 
-Write a startup pitch for an AI-based business productivity tool.
+"Write an educational article about renewable energy. Use simple English suitable for engineering students. Maintain a formal academic tone, include scientifically relevant information, avoid unnecessary technical jargon, and exclude unrelated topics."
 
-#### Output
+**Expected Output:**
 
-## Introducing NeuroBoost – AI Productivity Assistant
+A focused educational article written in simple academic language without unrelated information.
 
-NeuroBoost is an AI productivity assistant that automates meeting notes, schedules, and email replies.
+**Applications:**
+- Academic content creation.
+- Professional article writing.
+- Educational documentation.
 
-Designed for hybrid teams, it saves up to 4 hours daily per user and integrates with:
+**Benefits:**
+- Maintains the required tone.
+- Removes irrelevant information.
+- Improves clarity and relevance.
 
-- Slack
-- Gmail
-- Notion
+## SCENARIO 1: EDUCATIONAL REPORT ON RENEWABLE ENERGY
 
-### Key Benefits
+### Step 2: Create the Basic Prompt
 
-- Automated meeting summaries
-- Intelligent scheduling
-- Smart email drafting
-- Productivity enhancement
+**Definition:**
 
-### Tagline
+A basic prompt is a simple instruction used to generate an initial draft without specifying detailed formatting or content requirements.
 
-Work Smarter. Think Faster. Lead Better.
+**Prompt:**
 
-## 4. Conclusion
+"Write a short report about renewable energy and explain its importance."
 
-By applying advanced prompt engineering techniques such as Query Decomposition, Decision Making, Answer Engineering, Semantic Filtering, Tail Generation, and Fact-Checking, business-focused AI outputs become more structured, accurate, professional, and decision-oriented. These techniques significantly enhance the quality of reports, case studies, and business communications generated through AI systems.
+**First Draft – Expected Output:**
 
-## Expected Output
+Renewable energy is energy obtained from natural sources that are continuously replenished. Solar energy, wind energy, hydropower, and biomass are common examples. Renewable energy helps reduce dependence on fossil fuels and supports environmental sustainability.
 
-1. Structured business reports and case studies generated using advanced prompts.
+### Step 3: Refine the Prompt Using Advanced Patterns
 
-2. Comparison between unstructured and structured outputs.
+The basic prompt is improved by combining query decomposition, answer engineering, and fact checklist techniques.
 
-3. Final documents that exhibit clarity, factual accuracy, and business professionalism.
+**Refined Prompt:**
 
-## Deliverables:
+"Prepare a detailed educational report on renewable energy. Explain its meaning, types, working principles, advantages, disadvantages, applications, and challenges. Use clear headings, simple academic English, and scientifically accurate explanations. Include a conclusion and reliable sources for important factual claims."
 
-1.	First Draft: A basic draft of the report, case study, article, or story generated using simple prompts.
+**Refined Output:**
 
-2.	Refined Content: A more detailed and structured output, achieved by applying more advanced prompt techniques.
+The report contains a detailed introduction, explanations of renewable energy sources, their applications, benefits, limitations, and future developments.
 
-3.	Multiple Versions: Different versions of the content, showing the effect of prompt changes on the output.
+### Step 4: Apply Multiple Prompt Patterns
 
-4.	Final Version: The polished version of the content after incorporating feedback and refining the prompts.
+**Prompt:**
 
-## Conclusion:
-By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
+"Compare solar, wind, hydro, and biomass energy. Select a suitable renewable energy source for rural applications. Explain the decision based on availability, cost, environmental impact, and practical usage. Continue the report with future developments in renewable energy technology."
+
+**Expected Output:**
+
+A comparison of renewable energy sources, a reasoned selection for rural applications, and an extended discussion of future developments.
+
+### Step 5: Final Generated Content
+
+**Title: Educational Report on Renewable Energy**
+
+**Introduction:**
+
+Renewable energy refers to energy obtained from natural resources that are replenished continuously. It plays an important role in reducing environmental pollution and supporting sustainable development.
+
+**Types of Renewable Energy:**
+
+1. **Solar Energy:** Energy obtained from sunlight using solar panels.
+2. **Wind Energy:** Electricity generated using wind turbines.
+3. **Hydropower:** Energy produced using flowing or falling water.
+4. **Biomass Energy:** Energy obtained from organic materials such as agricultural waste.
+
+**Advantages:**
+
+- Reduces dependence on fossil fuels.
+- Helps reduce greenhouse gas emissions.
+- Uses naturally replenished resources.
+- Supports long-term energy sustainability.
+
+**Disadvantages:**
+
+- Initial installation costs can be high.
+- Solar and wind energy depend on weather conditions.
+- Energy storage may be required.
+- Large installations may require significant land.
+
+**Applications:**
+
+- Electricity generation.
+- Agricultural irrigation.
+- Residential power supply.
+- Industrial energy production.
+
+**Future Scope:**
+
+Improvements in battery storage, solar panels, wind turbines, and smart-grid technologies can increase renewable energy adoption and efficiency.
+
+**Conclusion:**
+
+Renewable energy is an important solution for meeting future energy requirements while reducing environmental impacts. Its effective implementation can support sustainable development.
+
+## SCENARIO 2: ARTICLE ON CLIMATE CHANGE
+
+### Step 6: Create the Basic Prompt
+
+**Definition:**
+
+Basic prompting generates an initial article using a simple description of the selected topic.
+
+**Prompt:**
+
+"Write an article about climate change and explain its effects on the environment."
+
+**First Draft – Expected Output:**
+
+Climate change refers to long-term changes in temperature and weather patterns. Human activities such as burning fossil fuels and deforestation contribute to global warming. It affects ecosystems, agriculture, water resources, and human life.
+
+### Step 7: Refine the Prompt Using Advanced Patterns
+
+**Definition:**
+
+Advanced prompt refinement improves the initial article by adding structure, factual requirements, suitable tone, and detailed explanations.
+
+**Prompt:**
+
+"Write an educational article about climate change. Explain its causes, environmental effects, impacts on human life, preventive measures, and possible solutions. Use simple English, clear headings, a formal educational tone, and scientifically supported information."
+
+**Refined Output:**
+
+A structured article explaining the causes of climate change, its environmental and social impacts, and possible solutions.
+
+### Step 8: Apply Multiple Prompt Patterns
+
+**Prompt:**
+
+"Analyze the major causes of climate change and explain their effects. Organize the information into causes, consequences, solutions, and future recommendations. Include examples of renewable energy, afforestation, energy conservation, and sustainable transportation. Avoid unsupported statistics and distinguish scientific facts from predictions."
+
+**Expected Output:**
+
+A detailed article containing causes, consequences, solutions, and recommendations related to climate change.
+
+### Step 9: Final Generated Content
+
+**Title: Climate Change – Causes, Effects and Solutions**
+
+**Introduction:**
+
+Climate change refers to long-term changes in Earth's temperature and weather patterns. It is one of the major environmental challenges affecting the planet.
+
+**Causes of Climate Change:**
+
+1. Burning fossil fuels such as coal, oil, and natural gas.
+2. Deforestation and loss of forest areas.
+3. Industrial activities and greenhouse gas emissions.
+4. Unsustainable agricultural practices.
+
+**Effects of Climate Change:**
+
+- Rising global temperatures.
+- Melting glaciers and rising sea levels.
+- Changes in rainfall patterns.
+- Increased risks from extreme weather events.
+- Threats to biodiversity and ecosystems.
+
+**Solutions to Climate Change:**
+
+1. Promote renewable energy sources.
+2. Reduce unnecessary energy consumption.
+3. Encourage afforestation and forest conservation.
+4. Improve public transportation.
+5. Adopt sustainable industrial and agricultural practices.
+
+**Role of Individuals:**
+
+Individuals can contribute by saving electricity, reducing waste, using public transportation, planting trees, and supporting environmentally responsible practices.
+
+**Conclusion:**
+
+Climate change is a major environmental challenge that requires collective action. Governments, industries, and individuals must work together to reduce emissions and protect the environment for future generations.
+
+## COMPARISON OF PROMPTING TECHNIQUES
+
+| Prompt Pattern | Main Purpose | Expected Improvement |
+|---|---|---|
+| Query Decomposition | Divides complex topics into smaller parts | Better organization |
+| Decision Making | Evaluates and selects options | Better comparisons |
+| Answer Engineering | Controls output structure | Clear formatting |
+| Fact Checklist | Checks factual claims | Better reliability |
+| Tail Generation | Extends existing content | More detailed content |
+| Menu Actions | Provides multiple content choices | Flexible outputs |
+| Semantic Filter | Controls tone and relevance | Focused content |
+
+## COMPARISON OF GENERATED CONTENT
+
+| Evaluation Criteria | Basic Prompt | Refined Prompt |
+|---|---|---|
+| Content Length | Short | Detailed |
+| Structure | General paragraphs | Organized sections |
+| Accuracy | Requires verification | Includes fact-checking instructions |
+| Clarity | Basic explanation | Clear and focused explanation |
+| Creativity | Limited | Improved through refinement |
+| Relevance | General information | Topic-specific information |
+
+## COMPARISON OF AI TOOLS
+
+| AI Tool | Main Feature | Advantage |
+|---|---|---|
+| ChatGPT | Text generation and prompt refinement | Flexible content creation |
+| Google Gemini | AI-assisted research and writing | Supports different writing tasks |
+| Claude AI | Long-form content generation | Useful for structured documents |
+
+## OBSERVATION
+
+1. Basic prompts generated short and general content.
+2. Query decomposition improved the organization of information.
+3. Decision-making prompts helped compare different alternatives.
+4. Answer engineering produced well-structured reports and articles.
+5. Fact checklist prompts encouraged factual verification.
+6. Tail generation helped extend existing content with additional explanations.
+7. Menu actions provided multiple content-generation choices.
+8. Semantic filtering improved the tone, clarity, and relevance of the generated content.
+9. Combining multiple prompt patterns produced more complete and organized outputs.
+
+## DELIVERABLES
+
+1. **First Draft:** Initial report and article generated using basic prompts.
+2. **Refined Content:** Improved content using advanced prompt patterns.
+3. **Multiple Versions:** Basic, detailed, and advanced versions of the selected topics.
+4. **Final Version:** Completed educational report on renewable energy and article on climate change.
+5. **Comparison Report:** Evaluation of content quality before and after prompt refinement.
+
+## CONCLUSION
+
+This experiment demonstrates how different prompt patterns can be used to generate high-quality reports and articles using AI language models. Techniques such as query decomposition, decision making, answer engineering, fact checklist, tail generation, menu actions, and semantic filtering help improve the structure, accuracy, clarity, and relevance of generated content. Combining these techniques produces more organized and meaningful results.
+
+## RESULT
+
+Thus, the experiment was successfully performed using ChatGPT and different prompting techniques. An educational report on renewable energy and an article on climate change were generated using basic and advanced prompts. The generated outputs were compared based on structure, accuracy, clarity, and relevance. Hence, the importance of prompt patterns in AI-based content creation was understood.
